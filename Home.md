@@ -39,18 +39,6 @@ graph
 
 Na wykresie przedstawiono przykładowy odcinek chroniony
 
-**Segment wjazdowy** odpowiada za pracę semafora podłączonego do swojego **urządzenia**.
-
-**Segmenty 2..3..4** odpowiadają zarówno za pracę *swojego* semafora, ale również przesyła informację o 
-swoim stanie do poprzedzającego go segmentu.
-
-**Segment zwalniający** segment nie posiada semafora a jego rolę jest wykrycie opuszczenia chronionego odcinka.
-przesyła ingformację "droga wolna". 
-(wykorzystanie tej konfiguracji nie występuje w rzeczywistości, ale może ułatwić sterowanie ruchem)
-
-**Stacja** odpowiada za komunikację i odpowiednie wyświetlenie sygnałów na poprzedzających segmentach. [Zobacz](#moduł-wejściowy-stacji)
-
-
 
 ```mermaid
 flowchart LR
@@ -91,6 +79,12 @@ flowchart LR
   s2 <-->|stan| s3
   s2 <-->|stan| s4
 ```
+
+
+|**Segment wjazdowy** |**Segmenty 2..3..4**|**Segment zwalniający**|**Stacja**|
+|-|-|---|--|
+|odpowiada za pracę semafora podłączonego do swojego **urządzenia**.|odpowiadają zarówno za pracę *swojego* semafora, ale również przesyła informację o swoim stanie do poprzedzającego go segmentu.|segment nie posiada semafora a jego rolę jest wykrycie opuszczenia chronionego odcinka. przesyła ingformację "droga wolna". (wykorzystanie tej konfiguracji nie występuje w rzeczywistości, ale może ułatwić sterowanie ruchem)|odpowiada za komunikację i odpowiednie wyświetlenie sygnałów na poprzedzających segmentach. [Zobacz](#moduł-wejściowy-stacji)|
+
 
 
 
