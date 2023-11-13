@@ -5,6 +5,14 @@
 
 **Urządzenie** co do zasady ma być niezależne od sposobu detekcji pociagu
 
+# Słownik:
+**Urządzenie** - to docelowa implementacja niniejszego projektu (będzie służyło do obsługi semaforów na segmentach makiety kolejowej)
+
+**Segment** makiety - to nazwa najmniejszego elementu makiety modułowej. Segmenty mogą być jedno i dwu torowe.
+
+**Moduł** - to podelement - niezależny układ elektroniczny lub podprogram spełniający określone zadanie (nie moduł makietowy)
+
+
 # Index
 - [budowa modułowa](#budowa-modułowa)
   - [zewnętrzny moduł detekcji pociągu](#zewnętrzny-moduł-detekcji-pociągu)
@@ -192,3 +200,5 @@ Autoryzacja (ochrona ustawień **urządzenia** przed przypadkową zmianą)
 ### Funkcjonalne
 
 Praca jednego **urządzenia** na segmencie dwutorowym 
+
+Praca **urządzenia** na linii jednotorowej
