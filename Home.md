@@ -175,7 +175,7 @@ Następujące parametry muszą być konfigurowalne:
 
 ## Elementy do przemyślenia
 
-### Techniczne:
+### Techniczne
 
 Jakiego procesora użyć [dyskusja](https://github.com/jakubwojtyla/blocking-line/discussions/2)
 
