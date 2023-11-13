@@ -175,7 +175,7 @@ Następujące parametry muszą być konfigurowalne:
 
 ## Elementy do przemyślenia
 
-###Techniczne:
+### Techniczne:
 
 Jakiego procesora użyć [dyskusja](https://github.com/jakubwojtyla/blocking-line/discussions/2)
 
@@ -189,6 +189,6 @@ Jak podłączyć [moduł wejściowy stacji](#moduł-wejściowy-stacji)
 
 Autoryzacja (ochrona ustawień **urządzenia** przed przypadkową zmianą)
 
-###Funkcjonalne
+### Funkcjonalne
 
 Praca jednego **urządzenia** na segmencie dwutorowym 
