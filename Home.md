@@ -8,10 +8,13 @@
 # Słownik:
 **Urządzenie** - to docelowa implementacja niniejszego projektu (będzie służyło do obsługi semaforów na segmentach makiety kolejowej)
 
-**Segment** makiety - to nazwa najmniejszego elementu makiety modułowej. Segmenty mogą być jedno i dwu torowe.
+**Segment** makiety - to nazwa najmniejszego elementu makiety modułowej. Segmenty mogą być jedno i dwu torowe
 
 **Moduł** - to podelement - niezależny układ elektroniczny lub podprogram spełniający określone zadanie (nie moduł makietowy)
 
+**Linia** - to wszystkie segmenty pomiędzy dwiema stacjami, zawiera 1 lub więcej odcinków
+
+**Odcinek** - to część linii z kilkoma segmentami (pierwszy z urządzeniem, oraz kilka segmentami oddzelającymi)
 
 # Index
 - [budowa modułowa](#budowa-modułowa)
