@@ -18,7 +18,7 @@
 
 # Index
 - [budowa modułowa](https://github.com/jakubwojtyla/blocking-line/wiki/Budowa-modu%C5%82owa)
-  - [zewnętrzny moduł detekcji pociągu](https://github.com/jakubwojtyla/blocking-line/wiki/Zewn%C4%99trzny-modu%C5%82-detekcji-poci%C4%85gu)
+  - [moduł detekcji pociągu](https://github.com/jakubwojtyla/blocking-line/wiki/Modu%C5%82-detekcji-poci%C4%85gu)
   - [sterowanie zewnętrznym semaforem](https://github.com/jakubwojtyla/blocking-line/wiki/Modu%C5%82-sterowania-semaforem)
   - [moduł wejściowy do podłączenia na stacji](https://github.com/jakubwojtyla/blocking-line/wiki/Modu%C5%82-wej%C5%9Bciowy-stacji)
 - [konfigurowalna możliwość pracy](https://github.com/jakubwojtyla/blocking-line/wiki/Konfiguracja)
