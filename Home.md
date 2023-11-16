@@ -46,9 +46,9 @@ graph
   
 ```
 
-#### Przykładowa implementacja odcinka
+#### Przykładowa implementacja
 
-Na wykresie przedstawiono przykładowy odcinek chroniony
+Na wykresie przedstawiono przykładową chronioną linię
 
 
 ```mermaid
@@ -94,7 +94,7 @@ flowchart LR
 
 |**Segment wjazdowy** |**Segmenty 2..3..4**|**Segment zwalniający**|**Stacja**|
 |-|-|---|--|
-|odpowiada za pracę semafora podłączonego do swojego **urządzenia**.|odpowiadają zarówno za pracę *swojego* semafora, ale również przesyła informację o swoim stanie do poprzedzającego go segmentu.|segment nie posiada semafora a jego rolę jest wykrycie opuszczenia chronionego odcinka. przesyła ingformację "droga wolna". (wykorzystanie tej konfiguracji nie występuje w rzeczywistości, ale może ułatwić sterowanie ruchem)|odpowiada za komunikację i odpowiednie wyświetlenie sygnałów na poprzedzających segmentach. [Zobacz](#moduł-wejściowy-stacji)|
+|odpowiada za pracę semafora podłączonego do swojego **urządzenia**.|odpowiadają zarówno za pracę *swojego* semafora, ale również przesyła informację o swoim stanie do poprzedzającego go odcinka.|segment nie posiada semafora a jego rolę jest wykrycie opuszczenia chronionego odcinka. przesyła ingformację "droga wolna". (wykorzystanie tej konfiguracji nie występuje w rzeczywistości, ale może ułatwić sterowanie ruchem)|odpowiada za komunikację i odpowiednie wyświetlenie sygnałów na poprzedzających odcinkach. [Zobacz](#moduł-wejściowy-stacji)|
 
 
 
@@ -105,10 +105,10 @@ Poprzez ten moduł rozumiemy układ elektroniczny (lub podprogram), który podcz
 potrafi wykryć przejazd pociągu na odcinku, który obsługuje.
 
 Możliwe implementacje:
-- [poprzez sprawdzenie poboru prądu na odcinku](#sprawdzanie-poboru-prądu)
+- [poprzez sprawdzenie poboru prądu na segmencie](#sprawdzanie-poboru-prądu)
   - czujnik poboru prądu efekt Halla [np. tutaj](https://elektronikab2b.pl/technika/27823-czujniki-do-pomiaru-pradu-z-efektem-halla)
   - czujnik przekładnik prądowy [artykuł](http://thenscaler.com/?p=1080), [moduł](https://www.gotronik.pl/detektor-czujnik-pradu-ac-do-5a-ac-p-6330.html)
-- poprzez sprawdzenie przejazdu nad odcinkiem
+- poprzez sprawdzenie przejazdu nad torem na segmencie
   - czujnik światła (fotorezystory)
   - aktywny czujnik podczerwieni (PIR)
   - czujnik zbliżeniowy 
@@ -121,8 +121,8 @@ Wszelkie niedoskonałości wykrywania można filtrować filtrami dolnoprzepustow
 ```mermaid
 stateDiagram-v2 
 direction LR
-   low: Stan niski
-   hi:Stan wysoki
+   low: Brak pociągu
+   hi: Wykrycie pociągu
   low --> hi : wykryto pociąg
   note left of low: wysyła stan niski do urządzenia
   hi --> low : koniec wykrycia
@@ -132,11 +132,11 @@ direction LR
 ```
 
 #### Sprawdzanie poboru prądu 
-Polega na sprawdzeniu czy na odcinku torowiska pobierany jest prąd.
+Polega na sprawdzeniu czy na izolowanym fragmencie torowiska pobierany jest prąd.
 
 Sprawdzanie poboru prądu nie jest najlepszym sposobem wykrywania pociągu.
 
-Na testowanym odcinku wykrywane są tylko elementy taboru pobierające prąd.
+Na testowanym fragmencie wykrywane są tylko elementy taboru pobierające prąd.
 
 >Przykład 1: Przejazd pociągu towarowego:
 >
@@ -166,6 +166,10 @@ na semaforze wjazdowym na stacji.
 Moduł taki można zintegrować ze stacją (wewnątrz pulpitu - wymaga ingerencji w stację),
 albo wykonać zewnętrzną implementację, na której obsługa stacji powtarzałaby sygnał semafora wjazdowego.
 
+Możliwe implementacje:
+- poprzez informowanie **urządzenia** o sygnale (odpowiednie wejścia dla S1, S2...)
+- poprzez "podpięcie się" pod semafor w celu odczytania sygnału (np. przelotka pomiędzy podstawką semafora)
+
  
 **Urządzenie** po podłączeniu modułu wejściowego nie musi wykrywać pociągu, 
 Jego stan polegałby na ustawieniu sygnału przez obsługę stacji.
@@ -179,8 +183,8 @@ Jego stan polegałby na ustawieniu sygnału przez obsługę stacji.
 Kilka **urządzeń** tworzy odcinek chroniony. Odcinków chronionych może być wiele. 
 
 Następujące parametry muszą być konfigurowalne:
-- przynależność do odcinka chronionego
-- kolejność na odcinku chronionym
+- przynależność do chronionej linii
+- kolejność odcinków na chronionej linii
 - tryb pracy (jakie moduły są podłączone)
 
 
@@ -202,6 +206,6 @@ Autoryzacja (ochrona ustawień **urządzenia** przed przypadkową zmianą)
 
 ### Funkcjonalne
 
-Praca jednego **urządzenia** na segmencie dwutorowym 
+Praca jednego **urządzenia** na segmencie dwutorowym [dyskusja](https://github.com/jakubwojtyla/blocking-line/discussions/4)
 
 Praca **urządzenia** na linii jednotorowej
