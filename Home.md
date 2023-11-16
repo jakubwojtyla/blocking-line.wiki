@@ -97,9 +97,9 @@ flowchart LR
 ```
 
 
-|**Segment wjazdowy** |**Segmenty 2..3..4**|**Segment zwalniający**|**Stacja**|
+|**Segment 1** |**Segmenty 2..3..4**|**Segment zwalniający**|**Stacja**|
 |-|-|---|--|
-|odpowiada za pracę semafora podłączonego do swojego **urządzenia**.|odpowiadają zarówno za pracę *swojego* semafora, ale również przesyła informację o swoim stanie do poprzedzającego go odcinka.|segment nie posiada semafora a jego rolę jest wykrycie opuszczenia chronionego odcinka. przesyła ingformację "droga wolna". (wykorzystanie tej konfiguracji nie występuje w rzeczywistości, ale może ułatwić sterowanie ruchem)|odpowiada za komunikację i odpowiednie wyświetlenie sygnałów na poprzedzających odcinkach. [Zobacz](#moduł-wejściowy-stacji)|
+|odpowiada za pracę semafora podłączonego do swojego **urządzenia**|działa jak segment 1, ale również przesyła informację o swoim stanie do poprzedzającego go odcinka.|segment nie posiada semafora a jego rolę jest wykrycie opuszczenia chronionego odcinka. przesyła ingformację "droga wolna". (wykorzystanie tej konfiguracji nie występuje w rzeczywistości, ale może ułatwić sterowanie ruchem)|odpowiada za komunikację i odpowiednie wyświetlenie sygnałów na poprzedzających odcinkach. [Zobacz](#moduł-wejściowy-stacji)|
 
 
 
