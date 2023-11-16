@@ -26,5 +26,10 @@
   - jako SBL (2-3-4 stawna)
 - [elementy do przemyślenia / dyskusje](https://github.com/jakubwojtyla/blocking-line/wiki/Dyskusje)
 
- 
+ # Przykładowa implementacja
+
+Na filmie przedstawiam działający przykład działania 4 urządzeń.\
+Zamiast **modułu detekcji pociągu** zwieram palcem piny procesora, co symuluje przejazd pociągu.
+
+[![IMAGE ALT TEXT HERE](https://img.youtube.com/vi/Y7iBG2tcPHY/0.jpg)](https://www.youtube.com/watch?v=Y7iBG2tcPHY)
 
