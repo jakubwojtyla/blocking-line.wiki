@@ -1,0 +1,8 @@
+- [budowa modułowa](#budowa-modułowa)
+  - [zewnętrzny moduł detekcji pociągu](#zewnętrzny-moduł-detekcji-pociągu)
+  - [sterowanie zewnętrznym semaforem](#sterowanie-semaforem)
+  - [moduł wejściowy do podłączenia na stacji](#moduł-wejściowy-stacji)
+- [konfigurowalna możliwość pracy](#konfiguracje)
+  - jako posterunek odstępowy
+  - jako SBL (2-3-4 stawna)
+- [Elementy do przemyślenia](#elementy-do-przemyślenia)
