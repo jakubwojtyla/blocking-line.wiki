@@ -64,11 +64,12 @@ flowchart LR
   sem4[Semafor]
   sem3[Semafor]
   
-  subgraph s1[segment wjazdowy]
+  subgraph s1[segment 1]
     direction TB
     det4-->d4
     d4-->sem4
   end
+ 
   subgraph s2[segment 2..3..4]
     direction TB
     det3-->d3
@@ -86,9 +87,13 @@ flowchart LR
     sta1-->d1
   end
    
-  s1 <-->|stan| s2
-  s2 <-->|stan| s3
-  s2 <-->|stan| s4
+ 
+  s1 ---|segmenty zwykłe| s2
+  s2 ---|segmenty zwykłe| s3
+  s2 ---|segmenty zwykłe| s4
+
+
+
 ```
 
 
