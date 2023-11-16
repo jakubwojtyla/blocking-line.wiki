@@ -4,6 +4,7 @@
 Kilka **urządzeń** tworzy odcinek chroniony. Odcinków chronionych może być wiele. 
 
 Następujące parametry muszą być konfigurowalne:
-- przynależność do chronionej linii
-- kolejność odcinków na chronionej linii
-- tryb pracy (jakie moduły są podłączone)
+- dane połączeniowe w zależności od medium połączenia (SSID, IP)
+- tryb pracy
+
+
