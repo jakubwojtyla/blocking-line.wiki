@@ -1,4 +1,4 @@
-- [słownik](https://github.com/jakubwojtyla/blocking-line/wiki/Index#s%C5%82ownik)
+- [słownik](https://github.com/jakubwojtyla/blocking-line/wiki/Home#s%C5%82ownik)
 - [budowa modułowa](https://github.com/jakubwojtyla/blocking-line/wiki/Budowa-modu%C5%82owa)
   - [zewnętrzny moduł detekcji pociągu](https://github.com/jakubwojtyla/blocking-line/wiki/Zewn%C4%99trzny-modu%C5%82-detekcji-poci%C4%85gu)
   - [sterowanie zewnętrznym semaforem](https://github.com/jakubwojtyla/blocking-line/wiki/Modu%C5%82-sterowania-semaforem)
