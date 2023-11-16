@@ -24,7 +24,7 @@
 - [konfigurowalna możliwość pracy](https://github.com/jakubwojtyla/blocking-line/wiki/Konfiguracja)
   - jako posterunek odstępowy
   - jako SBL (2-3-4 stawna)
-- [Elementy do przemyślenia / dyskusje](https://github.com/jakubwojtyla/blocking-line/wiki/Dyskusje)
+- [elementy do przemyślenia / dyskusje](https://github.com/jakubwojtyla/blocking-line/wiki/Dyskusje)
 
  
 
