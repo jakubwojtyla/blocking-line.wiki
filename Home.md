@@ -21,6 +21,9 @@
   - [moduł detekcji pociągu](https://github.com/jakubwojtyla/blocking-line/wiki/Modu%C5%82-detekcji-poci%C4%85gu)
   - [sterowanie zewnętrznym semaforem](https://github.com/jakubwojtyla/blocking-line/wiki/Modu%C5%82-sterowania-semaforem)
   - [moduł wejściowy do podłączenia na stacji](https://github.com/jakubwojtyla/blocking-line/wiki/Modu%C5%82-wej%C5%9Bciowy-stacji)
+  - moduł tarczy ostrzegawczej 
+  - moduł tarczy przejazdowej 
+  - moduł obsługi rogatek 
 - [konfigurowalna możliwość pracy](https://github.com/jakubwojtyla/blocking-line/wiki/Konfiguracja)
   - jako posterunek odstępowy
   - jako SBL (2-3-4 stawna)
